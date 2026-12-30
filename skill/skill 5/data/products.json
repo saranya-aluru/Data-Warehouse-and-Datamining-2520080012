@@ -1,0 +1,20 @@
+[
+  {
+    "product_id": 201,
+    "product_name": "Laptop",
+    "category": "Electronics",
+    "price": 55000
+  },
+  {
+    "product_id": 202,
+    "product_name": "Mobile",
+    "category": "Electronics",
+    "price": 25000
+  },
+  {
+    "product_id": 203,
+    "product_name": "Chair",
+    "category": "Furniture",
+    "price": 5000
+  }
+]

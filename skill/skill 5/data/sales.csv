@@ -1,0 +1,4 @@
+transaction_id,sale_date,customer_id,product_id,quantity,unit_price
+1001,2026-01-01,101,201,2,55000
+1002,2026-01-02,102,202,3,25000
+1003,2026-01-03,103,203,4,5000
